@@ -1,5 +1,5 @@
-<h1 align="center">Hi, I'm Birrul 👋</h1>
-<h3 align="center">Physics Graduate · LIBS Spectroscopy · HPC & Data Analysis</h3>
+<h1 align="center">Hi, I'm Birrul Walidain 👋</h1>
+<h3 align="center">M.Sc. Candidate in Physics · Plasma Diagnostics &amp; LIBS · Deep Learning &amp; HPC</h3>
 
 <p align="center">
   <a href="https://github.com/birrulwldain"><img src="https://komarev.com/ghpvc/?username=birrulwldain&label=Profile+Views&color=0e75b6&style=flat" alt="profile views"/></a>
@@ -9,12 +9,15 @@
 
 ## 🧑‍💻 About Me
 
-I'm a computational physicist focused on **LIBS (Laser-Induced Breakdown Spectroscopy)** and large-scale experimental data analysis using **High Performance Computing (HPC)**. I build automated analysis pipelines — from Voigt profile fitting and CF-LIBS calculations to interactive data visualization.
+I am a computational physicist and Master's student at **Universitas Syiah Kuala** (collaborating with **BRIN Research Center for Photonics**), focusing on **Laser-Induced Breakdown Spectroscopy (LIBS)**, **transient plasma diagnostics**, and **physics-informed deep learning** for high-dimensional spectral decomposition.
 
-- 🔬 **Research:** LIBS spectroscopy, elemental analysis, optical signal processing
-- 🖥️ **HPC:** CPU cluster simulation, batch job management
-- 📊 **Analysis:** Python, NumPy, SciPy, pandas, matplotlib
-- 📝 **Publications:** ICTAP, ICCAS
+My work bridges fundamental plasma physics (**Saha-Boltzmann equations**, **radiative transfer modeling**, **CF-LIBS**) with scalable **deep learning (CNN-Transformer / Informer)** and **High-Performance Computing (HPC)** to accelerate spectral analysis and inverse modeling.
+
+- 🔬 **Research:** Transient plasma diagnostics, CF-LIBS, radiative transfer modeling, optical emission spectroscopy (OES)
+- 🧠 **AI / ML:** Deep learning spectral decomposition (CNN-Transformer, Informer), SVR, PyTorch
+- 🖥️ **HPC:** GPU cluster workflows (A100), SLURM, Singularity, Linux/Bash automation
+- 📊 **Computing:** Python (PyTorch, SciPy, NumPy, pandas, Matplotlib), LaTeX, R, C++/Qt
+- 📝 **Publications &amp; IP:** *IOP Conf. Ser.: Earth Environ. Sci.* (2026); Patent App. No. S00202506246 (Deep Learning &amp; LIBS)
 
 ---
 
@@ -23,29 +26,33 @@ I'm a computational physicist focused on **LIBS (Laser-Induced Breakdown Spectro
 <table>
   <tr>
     <td valign="top" width="33%">
-      <h3>Science & Computing</h3>
+      <h3>Plasma &amp; Spectroscopy</h3>
       <ul>
-        <li>Python (SciPy, NumPy, pandas)</li>
-        <li>LIBS Spectroscopy & Voigt Fitting</li>
-        <li>HPC / Batch Job (Linux Cluster)</li>
-        <li>Statistical Analysis & ANOVA</li>
-        <li>LaTeX</li>
+        <li>CF-LIBS &amp; Saha-Boltzmann</li>
+        <li>Radiative Transfer Modeling</li>
+        <li>Voigt Profile Fitting</li>
+        <li>Andor SOLIS / Mechelle Data</li>
+        <li>Statistical Analysis &amp; ANOVA</li>
       </ul>
     </td>
     <td valign="top" width="33%">
-      <h3>Tooling & DevOps</h3>
+      <h3>AI, ML &amp; Scientific Computing</h3>
       <ul>
-        <li>Git & GitHub Actions</li>
+        <li>PyTorch (CNN-Transformer, Informer)</li>
+        <li>NumPy, SciPy, pandas, Matplotlib</li>
+        <li>SVR &amp; Spectral Decomposition</li>
+        <li>R &amp; LaTeX</li>
+        <li>Qt Desktop Apps (C++/Python)</li>
+      </ul>
+    </td>
+    <td valign="top" width="33%">
+      <h3>HPC &amp; Engineering</h3>
+      <ul>
+        <li>SLURM &amp; Singularity (GPU Cluster)</li>
         <li>Linux / Bash Scripting</li>
+        <li>Git &amp; GitHub Actions</li>
         <li>Docker (basic)</li>
-      </ul>
-    </td>
-    <td valign="top" width="33%">
-      <h3>Web & Others</h3>
-      <ul>
-        <li>HTML, CSS, JavaScript</li>
-        <li>Node.js (basic)</li>
-        <li>Figma</li>
+        <li>REST APIs (predictor-api)</li>
       </ul>
     </td>
   </tr>
@@ -70,4 +77,4 @@ I'm a computational physicist focused on **LIBS (Laser-Induced Breakdown Spectro
 
 ---
 
-<p align="center">© 2026 Birrul Wldain</p>
+<p align="center">© 2026 Birrul Walidain</p>
